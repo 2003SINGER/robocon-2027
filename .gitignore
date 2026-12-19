@@ -1,0 +1,14 @@
+# Ignored project directories
+old/
+招新以及吐槽/
+.obsidian/
+
+# SolidWorks / Office temporary and lock files
+~$*
+*.tmp
+*.bak
+
+# OS generated files
+Thumbs.db
+desktop.ini
+.DS_Store
